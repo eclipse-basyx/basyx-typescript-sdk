@@ -191,7 +191,7 @@ importers:
     dependencies:
       xmlsax-typescript:
         specifier: ^1.0.0-rc.1
-        version: 1.0.0
+        version: 1.0.1
     devDependencies:
       '@aas-core-works/aas-core3.1-typescript':
         specifier: ^1.0.0
@@ -1996,10 +1996,6 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  xmlsax-typescript@1.0.0:
-    resolution: {integrity: sha512-ekWO9zwNTxR697YuczP2LRGijmmtilwmTahUPNQtepqw81ACCG45Haq9TRUfLRRaqdIWLTtmdR0HdYk/xD8rFA==}
-    engines: {node: '>=20'}
-
   xmlsax-typescript@1.0.1:
     resolution: {integrity: sha512-DZjJq8U79aNbKTppcYmasu4eLYqqOMntGDG+kJQOIyWTjM5RAkOQGcj+3j83OII8S9BUoHMsprG1EKfjSgvOUg==}
     engines: {node: '>=20'}
@@ -3666,8 +3662,6 @@ snapshots:
       ansi-styles: 6.2.3
       string-width: 7.2.0
       strip-ansi: 7.2.0
-
-  xmlsax-typescript@1.0.0: {}
 
   xmlsax-typescript@1.0.1: {}
 
