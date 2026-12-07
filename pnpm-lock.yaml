@@ -195,7 +195,7 @@ importers:
     devDependencies:
       '@aas-core-works/aas-core3.1-typescript':
         specifier: ^1.0.0
-        version: 1.0.1
+        version: 1.1.0
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
@@ -256,8 +256,8 @@ importers:
 
 packages:
 
-  '@aas-core-works/aas-core3.1-typescript@1.0.1':
-    resolution: {integrity: sha512-77GX4Y8pFP+Rv9o3ZDECDBm4HDHdZOhw0AhNTfzSlm3fWIOIb4KNh7Bt5s9UsqDADPPAi4EF7/nT3JDVtl6SaQ==}
+  '@aas-core-works/aas-core3.1-typescript@1.1.0':
+    resolution: {integrity: sha512-IomsNwApmNObNOaJUP9h5Dt0M5b+FC0RrHYLYaG1L4yttCB+nsi2qlcfg/9vtA4/6CD9tQN1Lh0cCMSoLURVYA==}
 
   '@babel/helper-string-parser@7.27.1':
     resolution: {integrity: sha512-qMlSxKbpRlAridDExk92nSobyDdpPijUq2DW6oDnUqd0iOGxmQjyqhMIihI9+zv4LPyZdRje2cavWPbCbWm3eA==}
@@ -1721,8 +1721,8 @@ packages:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
 
-  source-map-js@1.2.4:
-    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
   source-map@0.6.1:
@@ -2000,8 +2000,8 @@ packages:
     resolution: {integrity: sha512-ekWO9zwNTxR697YuczP2LRGijmmtilwmTahUPNQtepqw81ACCG45Haq9TRUfLRRaqdIWLTtmdR0HdYk/xD8rFA==}
     engines: {node: '>=20'}
 
-  xmlsax-typescript@1.0.0-rc.2:
-    resolution: {integrity: sha512-6eoT6BVhCsX7F3KI3FFyr0C5aDwSMfyUsw4g5yUIsf4zp7yRZ5kTDWrM+QHRzQkjNUoJpGEGnUbUT/UcKsorXQ==}
+  xmlsax-typescript@1.0.1:
+    resolution: {integrity: sha512-DZjJq8U79aNbKTppcYmasu4eLYqqOMntGDG+kJQOIyWTjM5RAkOQGcj+3j83OII8S9BUoHMsprG1EKfjSgvOUg==}
     engines: {node: '>=20'}
 
   y18n@5.0.8:
@@ -2031,9 +2031,9 @@ packages:
 
 snapshots:
 
-  '@aas-core-works/aas-core3.1-typescript@1.0.1':
+  '@aas-core-works/aas-core3.1-typescript@1.1.0':
     dependencies:
-      xmlsax-typescript: 1.0.0-rc.2
+      xmlsax-typescript: 1.0.1
 
   '@babel/helper-string-parser@7.27.1': {}
 
@@ -3324,7 +3324,7 @@ snapshots:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.4
+      source-map-js: 1.3.0
 
   prelude-ls@1.2.1: {}
 
@@ -3442,7 +3442,7 @@ snapshots:
 
   source-map-js@1.2.1: {}
 
-  source-map-js@1.2.4: {}
+  source-map-js@1.3.0: {}
 
   source-map@0.6.1:
     optional: true
@@ -3669,7 +3669,7 @@ snapshots:
 
   xmlsax-typescript@1.0.0: {}
 
-  xmlsax-typescript@1.0.0-rc.2: {}
+  xmlsax-typescript@1.0.1: {}
 
   y18n@5.0.8: {}
 
