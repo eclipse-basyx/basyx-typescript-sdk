@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+
+SPDX-License-Identifier: MIT
+-->
+
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/eclipse-basyx/basyx-typescript-sdk/build-sdk.yml)
 ![NPM Downloads](https://img.shields.io/npm/dw/basyx-typescript-sdk)
 [![NPM Version](https://img.shields.io/npm/v/basyx-typescript-sdk)](https://www.npmjs.com/package/basyx-typescript-sdk)

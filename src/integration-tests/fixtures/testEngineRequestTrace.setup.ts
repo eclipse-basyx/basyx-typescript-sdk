@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import fs from 'node:fs';
 
 const ENGINE_MODE_ENV = 'BASYX_TEST_ENGINE_MODE';

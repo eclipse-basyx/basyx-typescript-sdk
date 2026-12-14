@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { RequiredError } from '../../generated/runtime';
 import { convertQueryResult, toQueryRequestBody } from '../../lib/queryRequests';
 import { BooleanLiteral, Query, QuerySelect } from '../../models/Query';

@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import fs from 'node:fs';
 import { AasxFileClient } from '../clients/AasxFileClient';
 import { Configuration } from '../generated';

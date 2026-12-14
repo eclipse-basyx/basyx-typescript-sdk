@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 // Re-export all utilities as named exports for direct usage
 export * from './DescriptorUtils';
 export * from './KeyTypesUtil';

@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { getQueryEndpoints, supportsQuery } from '../../utils/ServiceDescriptionUtils';
 
 // Profiles advertised by the BaSyx Go AAS repository

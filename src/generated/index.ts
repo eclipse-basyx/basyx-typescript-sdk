@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import * as AasRepositoryService from './AasRepositoryService';
 import * as SubmodelRepositoryService from './SubmodelRepositoryService';
 import * as ConceptDescriptionRepositoryService from './ConceptDescriptionRepositoryService';

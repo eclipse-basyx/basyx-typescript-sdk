@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import type { ApiResult, ConditionalApiResult } from '../models/api';
 import type { Query } from '../models/Query';
 import type { QueryResult } from '../models/QueryResult';

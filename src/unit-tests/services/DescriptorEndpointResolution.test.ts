@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import type { EndpointConfigurationResolver } from '../../lib/endpointConfiguration';
 import { vi } from 'vitest';
 import { Configuration, type FetchAPI } from '../../generated/runtime';

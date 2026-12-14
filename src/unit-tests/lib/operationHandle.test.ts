@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { getOperationHandle } from '../../lib/operationHandle';
 
 const HANDLE_ID = '6f2a1c34-0d8e-4b7a-9f51-2c3d4e5f6a7b';

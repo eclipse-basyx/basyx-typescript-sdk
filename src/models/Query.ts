@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 /**
  * Model of the AAS Query Language (IDTA-01002-3, `$condition`, `$filters` and `$select`).
  *

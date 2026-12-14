@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 /**
  * A union for "no-throw" style responses:
  * Success => { success: true; data: T; statusCode?: number; etag?: string }

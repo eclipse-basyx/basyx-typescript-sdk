@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import type { JsonValue } from '@aas-core-works/aas-core3.1-typescript/jsonization';
 import { queryFromJsonable, toJsonableQuery } from '../../lib/queryJsonization';
 import {

@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 //import { FetchError, Message, RequiredError, ResponseError, Result } from '../generated';
 import {
     AasDiscoveryService,

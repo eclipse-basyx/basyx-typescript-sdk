@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { Configuration } from '../generated/runtime';
 import { AssetAdministrationShellDescriptor, SubmodelDescriptor } from '../models/Descriptors';
 import { findEndpoint, isRepositoryEndpoint } from '../utils/DescriptorUtils';
