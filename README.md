@@ -741,3 +741,16 @@ const deserializedEnv = deserializeXml(xmlString);
 console.log('AAS:', deserializedEnv.assetAdministrationShells);
 console.log('Submodels:', deserializedEnv.submodels);
 ```
+
+## Contributing
+
+Contributions are welcome! Sign the [Eclipse Contributor Agreement (ECA)](https://www.eclipse.org/legal/eca/) and follow
+the [contributing guide](CONTRIBUTING.md). Report security vulnerabilities as described in [SECURITY.md](SECURITY.md),
+not in public issues. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE), see [NOTICE.md](NOTICE.md) for third-party content. The
+OpenAPI specifications in `openapi` and the clients generated from them in `src/generated` are adapted from the IDTA AAS
+API specification and licensed under CC-BY-4.0. [REUSE.toml](REUSE.toml) and the SPDX header of each file give its
+license.
