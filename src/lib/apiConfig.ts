@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import type { ConditionalRequestHeaders } from '../models/api';
 
 export function applyDefaults(configuration: any, conditionalHeaders?: ConditionalRequestHeaders): any {

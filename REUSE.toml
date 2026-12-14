@@ -1,0 +1,53 @@
+# SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+#
+# SPDX-License-Identifier: MIT
+
+version = 1
+
+# Files that can not carry a comment: JSON (.prettierrc is JSON too) and the
+# AASX test package. When several annotations match a file, the last one wins.
+[[annotations]]
+path = ["**/*.json", ".prettierrc", "test-data/sample.aasx"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 the Eclipse BaSyx Authors"
+SPDX-License-Identifier = "MIT"
+
+# AAS XML test files, compared by the tests as they are.
+[[annotations]]
+path = "src/unit-tests/lib/aas-dataformat-xml/xml-test-files/*.xml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 the Eclipse BaSyx Authors"
+SPDX-License-Identifier = "MIT"
+
+# Written by pnpm or read by tools that do not expect a comment.
+[[annotations]]
+path = ["pnpm-lock.yaml", "pnpm-workspace.yaml", ".nvmrc", "**/.gitkeep"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 the Eclipse BaSyx Authors"
+SPDX-License-Identifier = "MIT"
+
+# Bookkeeping files of OpenAPI Generator, which rewrites them on each run.
+[[annotations]]
+path = ["src/generated/*/.openapi-generator/**", "src/generated/*/.openapi-generator-ignore"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 the Eclipse BaSyx Authors"
+SPDX-License-Identifier = "MIT"
+
+# Third-party content. See NOTICE.md.
+
+# Clients that OpenAPI Generator creates from the IDTA specifications in
+# openapi/, which are adapted from the IDTA AAS API specification (CC-BY-4.0).
+# The generator overwrites the whole file, so the license is given here.
+[[annotations]]
+path = [
+  "src/generated/runtime.ts",
+  "src/generated/*/index.ts",
+  "src/generated/*/apis/*.ts",
+  "src/generated/*/models/*.ts",
+]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2025 Industrial Digital Twin Association e.V. (IDTA)",
+  "2025 the Eclipse BaSyx Authors",
+]
+SPDX-License-Identifier = "CC-BY-4.0"

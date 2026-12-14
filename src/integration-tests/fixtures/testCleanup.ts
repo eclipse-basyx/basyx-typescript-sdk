@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { afterEach, beforeEach } from 'vitest';
 
 export type CleanupTask = () => Promise<void> | void;

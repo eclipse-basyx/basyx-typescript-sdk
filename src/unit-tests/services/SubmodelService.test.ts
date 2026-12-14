@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { ModellingKind, Submodel } from '@aas-core-works/aas-core3.1-typescript/types';
 import { type Mocked, type MockedClass, vi } from 'vitest';
 import { SubmodelRegistryClient } from '../../clients/SubmodelRegistryClient';

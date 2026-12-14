@@ -1,10 +1,52 @@
+# SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+#
+# SPDX-License-Identifier: MIT
+
 version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "daily"
+      time: "06:00"
+      timezone: "Etc/UTC"
+    cooldown:
+      default-days: 1
+    # A dependency goes to the first group it matches, so the order matters.
+    groups:
+      aas-stack:
+        patterns:
+          - "@aas-core-works/*"
+          - "xmlsax-typescript"
+      lint-and-format:
+        patterns:
+          - "eslint"
+          - "eslint-*"
+          - "@eslint/*"
+          - "typescript-eslint"
+          - "@typescript-eslint/*"
+          - "prettier"
+      vitest-stack:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
+      build-and-types:
+        patterns:
+          - "@types/*"
+          - "rolldown"
+          - "typedoc"
+          - "ts-node"
+          - "tsconfig-paths"
+          - "jiti"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+      time: "06:00"
+      timezone: "Etc/UTC"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    cooldown:
+      default-days: 1

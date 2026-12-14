@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 // ============================================================================
 // Client Classes - Direct access to BaSyx API clients
 // ============================================================================

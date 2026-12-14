@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { base64Decode, base64Encode } from '../../lib/base64Url';
 
 describe('base64Url', () => {

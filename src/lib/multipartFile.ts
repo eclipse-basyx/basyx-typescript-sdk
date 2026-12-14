@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 /**
  * Names a file for a multipart upload, so that the name is sent as the `filename` parameter of the
  * file part's `Content-Disposition` header. AAS Part 2 V3.2 reads the file name only from there;

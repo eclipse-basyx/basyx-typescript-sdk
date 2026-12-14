@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2025 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 /**
  * Encodes a given string into Base64 format.
  * Optionally transforms the output into a URL-safe Base64 string.

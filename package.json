@@ -20,7 +20,9 @@
     "bundle",
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSES",
+    "NOTICE.md"
   ],
   "scripts": {
     "build": "tsc",

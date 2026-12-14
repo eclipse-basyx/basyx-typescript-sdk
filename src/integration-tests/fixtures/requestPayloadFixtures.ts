@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import { Key, KeyTypes, Reference, ReferenceTypes } from '@aas-core-works/aas-core3.1-typescript/types';
 import { AasRepositoryService, SubmodelRepositoryService } from '../../generated';
 

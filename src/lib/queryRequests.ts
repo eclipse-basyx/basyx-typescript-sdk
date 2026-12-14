@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 the Eclipse BaSyx Authors
+//
+// SPDX-License-Identifier: MIT
+
 import type { JsonObject } from '@aas-core-works/aas-core3.1-typescript/jsonization';
 import type { QueryResult } from '../models/QueryResult';
 import { RequiredError } from '../generated/runtime';
